@@ -1,0 +1,4 @@
+python
+main()
+class __init__():
+print('hello,world!')
